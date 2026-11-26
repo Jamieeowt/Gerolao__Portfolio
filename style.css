@@ -49,16 +49,6 @@ textarea {
   overflow-x: hidden;
 }
 
-#line-particles {
-  position: fixed;
-  top: 0;
-  left: 220px;
-  width: 100px;
-  height: 100vh;
-  pointer-events: none;
-  z-index: 10;
-}
-
 .brand {
   font-size: 19px;
   font-weight: 700;
@@ -913,6 +903,51 @@ h1 em {
   color: #888;
 }
 
+.cert-text-section {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid #dededb;
+}
+
+.cert-text-heading {
+  font-family: "DM Mono", monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #777;
+  margin-bottom: 14px;
+}
+
+.cert-text-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+}
+
+.cert-text-item {
+  border: 1px solid #d5d5d1;
+  border-radius: 8px;
+  background: #fafaf8;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cert-text-issuer {
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  color: #888;
+  text-transform: uppercase;
+}
+
+.cert-text-item h4 {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-top: 4px;
+}
+
 /* Contact Section */
 .contact-section {
   display: grid;
@@ -1131,6 +1166,23 @@ html[data-theme="dark"] .certificate-mark {
   border-color: #333;
 }
 
+html[data-theme="dark"] .cert-text-section {
+  border-top-color: #2b2b2b;
+}
+
+html[data-theme="dark"] .cert-text-item {
+  background: #1c1c1c;
+  border-color: #2b2b2b;
+}
+
+html[data-theme="dark"] .cert-text-item h4 {
+  color: #f4f4f2;
+}
+
+html[data-theme="dark"] .credential-meta {
+  border-top-color: #2b2b2b;
+}
+
 html[data-theme="dark"] .avatar-wrap img {
   border-color: #fff;
 }
@@ -1195,7 +1247,6 @@ html[data-theme="dark"] nav a:hover {
   }
 
   .sidebar,
-  #line-particles,
   .hero,
   #projects,
   #education,
@@ -1333,6 +1384,10 @@ html[data-theme="dark"] nav a:hover {
     line-height: 1.25 !important;
   }
 
+  .resume-tight-list li {
+    margin-bottom: 2px !important;
+  }
+
   .resume-tag-wrap span {
     background: #e5e5e5 !important;
     color: #000 !important;
@@ -1346,9 +1401,6 @@ html[data-theme="dark"] nav a:hover {
 
 /* Responsive Rules */
 @media (max-width: 860px) {
-  #line-particles {
-    display: none;
-  }
   .sidebar {
     position: relative;
     width: 100%;
